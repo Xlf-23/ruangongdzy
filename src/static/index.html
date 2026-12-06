@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>校园易物 · 二手物品交易小系统</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="brandBtn" type="button">
+        <span class="brand-mark">易</span>
+        <span><strong>校园易物</strong><small>Campus Market</small></span>
+      </button>
+      <nav class="nav" id="mainNav">
+        <button type="button" class="nav-item active" data-view="home">逛一逛</button>
+        <button type="button" class="nav-item" data-view="publish">发布物品</button>
+        <button type="button" class="nav-item" data-view="favorites">我的收藏</button>
+        <button type="button" class="nav-item" data-view="myitems">我的发布</button>
+        <button type="button" class="nav-item" data-view="orders">交易意向</button>
+        <button type="button" class="nav-item" data-view="inquiries">消息中心</button>
+      </nav>
+      <div class="user-area" id="userArea"></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-copy">
+        <span class="tag">学生专属 · 校内自提</span>
+        <h1>让闲置流动起来，<br />让好物遇见新主人</h1>
+        <p>教材、数码、宿舍好物……把用不上的东西发布出来，让同校同学低价接手。</p>
+        <div class="hero-stats" id="heroStats">
+          <div><b id="statItems">--</b><span>件在售好物</span></div>
+          <div><b id="statUsers">--</b><span>位校园用户</span></div>
+          <div><b id="statDeals">--</b><span>笔成功交易</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card card-a">📚<span>教材 35 元</span></div>
+        <div class="art-card card-b">🎧<span>耳机 120 元</span></div>
+        <div class="art-card card-c">🛹<span>滑板 80 元</span></div>
+        <div class="art-circle"></div>
+      </div>
+    </div>
+    <div class="search-panel">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="search" placeholder="搜索教材、台灯、自行车……" />
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="category-row" id="categoryRow"></div>
+    </div>
+  </section>
+
+  <main class="page" id="viewRoot">
+    <div class="loading">正在加载好物……</div>
+  </main>
+
+  <footer class="footer">
+    <span>校园易物 · 软件工程大作业 Demo</span>
+    <span>Flask-free · Python 标准库 + SQLite + 原生前端</span>
+  </footer>
+
+  <!-- 登录 / 注册弹层 -->
+  <div class="modal hidden" id="authModal">
+    <div class="modal-mask" data-close="authModal"></div>
+    <div class="modal-dialog auth-dialog">
+      <button class="close-btn" type="button" data-close="authModal">×</button>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-auth="login">登录</button>
+        <button type="button" class="auth-tab" data-auth="register">注册</button>
+      </div>
+      <h2 id="authTitle">欢迎回来</h2>
+      <p class="muted" id="authSubtitle">使用学号账号或演示账号进入校园易物</p>
+      <form id="authForm">
+        <label>账号<input name="username" autocomplete="username" placeholder="例如 xiaolin" required /></label>
+        <label>密码<input name="password" type="password" autocomplete="current-password" placeholder="至少 6 位" required /></label>
+        <div id="registerExtra" class="hidden">
+          <label>昵称<input name="display_name" placeholder="例如 小林" /></label>
+          <label>学校/学院<input name="campus" placeholder="例如 计算机学院" /></label>
+        </div>
+        <button class="primary-btn wide" type="submit" id="authSubmit">登录</button>
+      </form>
+      <div class="demo-login">
+        <span>快速体验：</span>
+        <button type="button" data-demo-user="xiaolin">小林</button>
+        <button type="button" data-demo-user="azhe">阿哲</button>
+        <button type="button" data-demo-user="nana">娜娜</button>
+        <small>密码均为 123456</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- 物品详情弹层 -->
+  <div class="modal hidden" id="detailModal">
+    <div class="modal-mask" data-close="detailModal"></div>
+    <div class="modal-dialog detail-dialog" id="detailContent"></div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

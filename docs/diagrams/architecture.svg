@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#6c7b76"/>
+  </marker>
+  <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#16836b"/>
+  </marker>
+</defs>
+<rect width="1200" height="760" fill="#f7f9f6"/>
+<text x="48" y="54" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#1f2d2a">总体设计——系统架构图</text>
+<line x1="48" y1="72" x2="1152" y2="72" stroke="#cfd9d4" stroke-width="1.5"/>
+<rect x="180" y="110" width="700" height="96" rx="14" ry="14" fill="#ffffff" stroke="#cfd9d4" stroke-width="1.5"/>
+<rect x="180" y="110" width="10" height="96" rx="4" ry="4" fill="#16836b" stroke="#16836b" stroke-width="1.5"/>
+<text x="210" y="144" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="700" fill="#1f2d2a" text-anchor="start">表示层  浏览器 / UI</text>
+<text x="210" y="176" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="400" fill="#6c7b76" text-anchor="start">HTML5 + CSS3 + 原生 JavaScript（单页视图、表单校验、交互反馈）</text>
+<rect x="180" y="235" width="700" height="96" rx="14" ry="14" fill="#ffffff" stroke="#cfd9d4" stroke-width="1.5"/>
+<rect x="180" y="235" width="10" height="96" rx="4" ry="4" fill="#4ea8de" stroke="#4ea8de" stroke-width="1.5"/>
+<text x="210" y="269" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="700" fill="#1f2d2a" text-anchor="start">接口层  HTTP API</text>
+<text x="210" y="301" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="400" fill="#6c7b76" text-anchor="start">GET/POST/PUT/DELETE · JSON 协议 · 路由分发 · 统一错误码</text>
+<rect x="180" y="360" width="700" height="96" rx="14" ry="14" fill="#ffffff" stroke="#cfd9d4" stroke-width="1.5"/>
+<rect x="180" y="360" width="10" height="96" rx="4" ry="4" fill="#f0a04b" stroke="#f0a04b" stroke-width="1.5"/>
+<text x="210" y="394" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="700" fill="#1f2d2a" text-anchor="start">业务层  领域服务</text>
+<text x="210" y="426" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="400" fill="#6c7b76" text-anchor="start">认证鉴权 · 物品管理 · 收藏 / 咨询 / 交易 · 搜索排序</text>
+<rect x="180" y="485" width="700" height="96" rx="14" ry="14" fill="#ffffff" stroke="#cfd9d4" stroke-width="1.5"/>
+<rect x="180" y="485" width="10" height="96" rx="4" ry="4" fill="#8b7bd8" stroke="#8b7bd8" stroke-width="1.5"/>
+<text x="210" y="519" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="700" fill="#1f2d2a" text-anchor="start">数据层  SQLite</text>
+<text x="210" y="551" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="400" fill="#6c7b76" text-anchor="start">users / items / favorites / inquiries / orders / sessions</text>
+<line x1="530" y1="206" x2="530" y2="235" stroke="#16836b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="530.0" y="214.5" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle"></text>
+<line x1="530" y1="331" x2="530" y2="360" stroke="#16836b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="530.0" y="339.5" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle"></text>
+<line x1="530" y1="456" x2="530" y2="485" stroke="#16836b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="530.0" y="464.5" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle"></text>
+<rect x="930" y="110" width="230" height="471" rx="14" ry="14" fill="#f0f7f3" stroke="#cfe3d9" stroke-width="1.5"/>
+<text x="1045" y="150" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="19" font-weight="700" fill="#16836b" text-anchor="middle">横切关注点</text>
+<rect x="955" y="180" width="180" height="52" rx="9" ry="9" fill="#ffffff" stroke="#dbe7e0" stroke-width="1.5"/>
+<text x="1045" y="213" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">登录会话 Token</text>
+<rect x="955" y="252" width="180" height="52" rx="9" ry="9" fill="#ffffff" stroke="#dbe7e0" stroke-width="1.5"/>
+<text x="1045" y="285" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">参数与权限校验</text>
+<rect x="955" y="324" width="180" height="52" rx="9" ry="9" fill="#ffffff" stroke="#dbe7e0" stroke-width="1.5"/>
+<text x="1045" y="357" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">异常统一处理</text>
+<rect x="955" y="396" width="180" height="52" rx="9" ry="9" fill="#ffffff" stroke="#dbe7e0" stroke-width="1.5"/>
+<text x="1045" y="429" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">操作日志输出</text>
+<rect x="955" y="468" width="180" height="52" rx="9" ry="9" fill="#ffffff" stroke="#dbe7e0" stroke-width="1.5"/>
+<text x="1045" y="501" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">数据库事务</text>
+<line x1="880" y1="285" x2="930" y2="285" stroke="#16836b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<text x="905.0" y="279.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle"></text>
+<rect x="180" y="630" width="700" height="70" rx="12" ry="12" fill="#fff8ed" stroke="#f2dcb9" stroke-width="1.5"/>
+<text x="530" y="662" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#9a6824" text-anchor="middle">部署形态：Python 标准库 HTTP 服务器（ThreadingHTTPServer） + 本地 SQLite 文件，开箱即用</text>
+<text x="48" y="726" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" fill="#6c7b76">数据流：浏览器 → REST API → 业务服务 → SQLite；所有响应经 JSON 序列化返回。</text>
+</svg>

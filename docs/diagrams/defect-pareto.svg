@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#6c7b76"/>
+  </marker>
+  <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#16836b"/>
+  </marker>
+</defs>
+<rect width="1200" height="760" fill="#f7f9f6"/>
+<text x="48" y="54" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#1f2d2a">维护阶段——缺陷帕累托图</text>
+<line x1="48" y1="72" x2="1152" y2="72" stroke="#cfd9d4" stroke-width="1.5"/>
+<line x1="120" y1="620" x2="1100" y2="620" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="120" y1="620" x2="120" y2="160" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="112" y1="620.0" x2="1100" y2="620.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="625.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">0</text>
+<line x1="112" y1="560.0" x2="1100" y2="560.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="565.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">2</text>
+<line x1="112" y1="500.0" x2="1100" y2="500.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="505.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">4</text>
+<line x1="112" y1="440.0" x2="1100" y2="440.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="445.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">6</text>
+<line x1="112" y1="380.0" x2="1100" y2="380.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="385.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">8</text>
+<line x1="112" y1="320.0" x2="1100" y2="320.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="325.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">10</text>
+<line x1="112" y1="260.0" x2="1100" y2="260.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="265.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">12</text>
+<line x1="112" y1="200.0" x2="1100" y2="200.0" stroke="#edf1ee" stroke-width="1"/>
+<text x="104" y="205.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="400" fill="#6c7b76" text-anchor="end">14</text>
+<text x="104" y="118" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="start">缺陷数量（件）</text>
+<text x="1110" y="150" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="600" fill="#6c7b76" text-anchor="start">累计占比</text>
+<line x1="1100" y1="160" x2="1100" y2="620" stroke="#6c7b76" stroke-width="1.5"/>
+<rect x="165" y="260.0" width="120" height="360.0" rx="4" ry="4" fill="#9bd3c1" stroke="#16836b" stroke-width="1.5"/>
+<text x="225.0" y="250.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="700" fill="#16836b" text-anchor="middle">12</text>
+<text x="225.0" y="648" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">表单校验遗漏</text>
+<text x="225.0" y="438.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="700" fill="#f0a04b" text-anchor="middle">40%</text>
+<rect x="340" y="380.0" width="120" height="240.0" rx="4" ry="4" fill="#9bd3c1" stroke="#16836b" stroke-width="1.5"/>
+<text x="400.0" y="370.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="700" fill="#16836b" text-anchor="middle">8</text>
+<text x="400.0" y="648" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">权限边界</text>
+<text x="400.0" y="326.00000000000006" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="700" fill="#f0a04b" text-anchor="middle">67%</text>
+<rect x="515" y="470.0" width="120" height="150.0" rx="4" ry="4" fill="#9bd3c1" stroke="#16836b" stroke-width="1.5"/>
+<text x="575.0" y="460.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="700" fill="#16836b" text-anchor="middle">5</text>
+<text x="575.0" y="648" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">页面渲染</text>
+<text x="575.0" y="255.99999999999994" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="700" fill="#f0a04b" text-anchor="middle">83%</text>
+<rect x="690" y="530.0" width="120" height="90.0" rx="4" ry="4" fill="#9bd3c1" stroke="#16836b" stroke-width="1.5"/>
+<text x="750.0" y="520.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="700" fill="#16836b" text-anchor="middle">3</text>
+<text x="750.0" y="648" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">数据库并发</text>
+<text x="750.0" y="214.00000000000006" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="700" fill="#f0a04b" text-anchor="middle">93%</text>
+<rect x="865" y="560.0" width="120" height="60.0" rx="4" ry="4" fill="#9bd3c1" stroke="#16836b" stroke-width="1.5"/>
+<text x="925.0" y="550.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="700" fill="#16836b" text-anchor="middle">2</text>
+<text x="925.0" y="648" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">文档不一致</text>
+<text x="925.0" y="186.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="700" fill="#f0a04b" text-anchor="middle">100%</text>
+<polyline points="225.0,452.0 400.0,340.00000000000006 575.0,269.99999999999994 750.0,228.00000000000006 925.0,200.0" fill="none" stroke="#f0a04b" stroke-width="3"/>
+<circle cx="225.0" cy="452.0" r="5" fill="#f0a04b" stroke="white" stroke-width="2"/>
+<circle cx="400.0" cy="340.00000000000006" r="5" fill="#f0a04b" stroke="white" stroke-width="2"/>
+<circle cx="575.0" cy="269.99999999999994" r="5" fill="#f0a04b" stroke="white" stroke-width="2"/>
+<circle cx="750.0" cy="228.00000000000006" r="5" fill="#f0a04b" stroke="white" stroke-width="2"/>
+<circle cx="925.0" cy="200.0" r="5" fill="#f0a04b" stroke="white" stroke-width="2"/>
+<rect x="760" y="130" width="300" height="58" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="1.5"/>
+<text x="780" y="165" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#d2603a" text-anchor="start">关键少数：前两类占 66.7%</text>
+<text x="48" y="726" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" fill="#6c7b76">数据来源：Demo 开发自测与 AI 辅助产出评审共记录 30 项缺陷；复盘后优先修复校验与权限问题。</text>
+</svg>

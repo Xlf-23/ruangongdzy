@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#6c7b76"/>
+  </marker>
+  <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#16836b"/>
+  </marker>
+</defs>
+<rect width="1200" height="760" fill="#f7f9f6"/>
+<text x="48" y="54" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#1f2d2a">需求分析——系统用例图</text>
+<line x1="48" y1="72" x2="1152" y2="72" stroke="#cfd9d4" stroke-width="1.5"/>
+<rect x="250" y="110" width="650" height="560" rx="18" ry="18" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<text x="575" y="145" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="700" fill="#16836b" text-anchor="middle">校园二手物品交易小系统</text>
+<circle cx="120" cy="220" r="16" fill="none" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="120" y1="236" x2="120" y2="272" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="98" y1="252" x2="142" y2="252" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="120" y1="272" x2="102" y2="302" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="120" y1="272" x2="138" y2="302" stroke="#1f2d2a" stroke-width="2"/>
+<text x="120" y="328" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#1f2d2a" text-anchor="middle">游客</text>
+<circle cx="120" cy="470" r="16" fill="none" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="120" y1="486" x2="120" y2="522" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="98" y1="502" x2="142" y2="502" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="120" y1="522" x2="102" y2="552" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="120" y1="522" x2="138" y2="552" stroke="#1f2d2a" stroke-width="2"/>
+<text x="120" y="578" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#1f2d2a" text-anchor="middle">学生买家</text>
+<circle cx="1080" cy="270" r="16" fill="none" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1080" y1="286" x2="1080" y2="322" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1058" y1="302" x2="1102" y2="302" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1080" y1="322" x2="1062" y2="352" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1080" y1="322" x2="1098" y2="352" stroke="#1f2d2a" stroke-width="2"/>
+<text x="1080" y="378" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#1f2d2a" text-anchor="middle">学生卖家</text>
+<circle cx="1080" cy="530" r="16" fill="none" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1080" y1="546" x2="1080" y2="582" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1058" y1="562" x2="1102" y2="562" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1080" y1="582" x2="1062" y2="612" stroke="#1f2d2a" stroke-width="2"/>
+<line x1="1080" y1="582" x2="1098" y2="612" stroke="#1f2d2a" stroke-width="2"/>
+<text x="1080" y="638" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#1f2d2a" text-anchor="middle">系统管理员</text>
+<ellipse cx="420" cy="200" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="420" y="205" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">注册 / 登录</text>
+<ellipse cx="630" cy="200" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="630" y="205" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">浏览 / 搜索物品</text>
+<ellipse cx="420" cy="330" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="420" y="335" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">收藏物品</text>
+<ellipse cx="630" cy="330" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="630" y="335" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">发起咨询</text>
+<ellipse cx="420" cy="460" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="420" y="465" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">发起交易意向</text>
+<ellipse cx="630" cy="460" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="630" y="465" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">发布 / 编辑物品</text>
+<ellipse cx="420" cy="590" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="420" y="595" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">管理订单状态</text>
+<ellipse cx="630" cy="590" rx="105" ry="34" fill="#e4f4ee" stroke="#16836b" stroke-width="2"/>
+<text x="630" y="595" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="600" fill="#1f2d2a" text-anchor="middle">数据维护</text>
+<line x1="160" y1="250" x2="315" y2="200" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="237.5" y="219.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="160" y1="248" x2="315" y2="330" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="237.5" y="283.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="160" y1="500" x2="315" y2="330" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="237.5" y="409.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="160" y1="505" x2="315" y2="460" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="237.5" y="476.5" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="160" y1="510" x2="315" y2="590" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="237.5" y="544.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="1020" y1="300" x2="735" y2="460" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="877.5" y="374.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="1020" y1="305" x2="735" y2="330" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="877.5" y="311.5" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="1020" y1="560" x2="735" y2="590" stroke="#6c7b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="877.5" y="569.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle"></text>
+<line x1="900" y1="200" x2="735" y2="200" stroke="#16836b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<text x="817.5" y="194.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle"></text>
+<text x="575" y="686" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#6c7b76" text-anchor="middle">说明：登录后可使用收藏、咨询、交易和发布功能；卖家负责回复与确认成交，管理员负责数据维护。</text>
+<text x="48" y="726" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" fill="#6c7b76">用例粒度和角色权限对应需求文档 FR-01 ~ FR-12。</text>
+</svg>

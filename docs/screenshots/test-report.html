@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><style>
+    body{margin:0;padding:36px 44px;background:#f5f7f4;color:#1f2d2a;font-family:'Microsoft YaHei',sans-serif}
+    h1{margin:0 0 8px;font-size:30px} .badge{display:inline-block;background:#e4f4ee;color:#16836b;padding:6px 14px;border-radius:999px;font-weight:700}
+    pre{background:#fff;border:1px solid #e3e9e5;border-radius:14px;padding:24px;font-size:14px;line-height:1.55;white-space:pre-wrap;box-shadow:0 8px 24px rgba(29,61,51,.07)}
+    </style></head><body><h1>校园易物 · API 集成测试结果</h1>
+    <span class="badge">9 项用例全部通过</span>
+    <pre>test_protected_endpoint_requires_token (test_api.AuthTests.test_protected_endpoint_requires_token) ... ok
+test_register_login_and_duplicate (test_api.AuthTests.test_register_login_and_duplicate) ... ok
+test_health (test_api.HealthTests.test_health) ... ok
+test_favorite_toggle_and_list (test_api.InteractionTests.test_favorite_toggle_and_list) ... ok
+test_inquiry_and_reply_permission (test_api.InteractionTests.test_inquiry_and_reply_permission) ... ok
+test_order_flow_marks_item_sold (test_api.InteractionTests.test_order_flow_marks_item_sold) ... ok
+test_owner_permission (test_api.ItemTests.test_owner_permission) ... ok
+test_publish_search_and_validation (test_api.ItemTests.test_publish_search_and_validation) ... ok
+test_sorting_and_category_filter (test_api.ItemTests.test_sorting_and_category_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.510s
+
+OK
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 401 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 409 -
+[HTTP] 127.0.0.1 - &quot;POST /api/login HTTP/1.1&quot; 401 -
+[HTTP] 127.0.0.1 - &quot;POST /api/login HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;GET /api/me HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;GET /api/health HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items/1/favorite HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;GET /api/favorites HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items/1/favorite HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items/2/inquiries HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/inquiries/1/reply HTTP/1.1&quot; 403 -
+[HTTP] 127.0.0.1 - &quot;POST /api/inquiries/1/reply HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;GET /api/inquiries HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items/3/orders HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items/3/orders HTTP/1.1&quot; 409 -
+[HTTP] 127.0.0.1 - &quot;PUT /api/orders/1/status HTTP/1.1&quot; 403 -
+[HTTP] 127.0.0.1 - &quot;PUT /api/orders/1/status HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;GET /api/items/3 HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;PUT /api/items/1 HTTP/1.1&quot; 403 -
+[HTTP] 127.0.0.1 - &quot;DELETE /api/items/1 HTTP/1.1&quot; 403 -
+[HTTP] 127.0.0.1 - &quot;PUT /api/items/1 HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;GET /api/items?keyword=%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0 HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 400 -
+[HTTP] 127.0.0.1 - &quot;POST /api/register HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;POST /api/items HTTP/1.1&quot; 201 -
+[HTTP] 127.0.0.1 - &quot;GET /api/items?sort=price_asc HTTP/1.1&quot; 200 -
+[HTTP] 127.0.0.1 - &quot;GET /api/items?category=%E5%AE%BF%E8%88%8D%E7%94%9F%E6%B4%BB HTTP/1.1&quot; 200 -
+</pre></body></html>

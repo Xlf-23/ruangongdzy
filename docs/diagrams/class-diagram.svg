@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#6c7b76"/>
+  </marker>
+  <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#16836b"/>
+  </marker>
+</defs>
+<rect width="1400" height="900" fill="#f7f9f6"/>
+<text x="48" y="54" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#1f2d2a">详细设计——UML 类图</text>
+<line x1="48" y1="72" x2="1352" y2="72" stroke="#cfd9d4" stroke-width="1.5"/>
+<rect x="60" y="120" width="250" height="180" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M60,160 H310 M60,290 H310" stroke="#cfd9d4" fill="none"/>
+<rect x="60" y="120" width="250" height="40" rx="10" ry="10" fill="#16836b" stroke="#16836b" stroke-width="2"/>
+<text x="185.0" y="147" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">User</text>
+<text x="74" y="182" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+id: int</text>
+<text x="74" y="206" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+username: str</text>
+<text x="74" y="230" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+password_hash: str</text>
+<text x="74" y="254" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+display_name: str</text>
+<text x="74" y="278" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+campus: str</text>
+<text x="74" y="314" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+verify_password()</text>
+<rect x="380" y="120" width="250" height="180" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M380,160 H630 M380,290 H630" stroke="#cfd9d4" fill="none"/>
+<rect x="380" y="120" width="250" height="40" rx="10" ry="10" fill="#4ea8de" stroke="#4ea8de" stroke-width="2"/>
+<text x="505.0" y="147" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Item</text>
+<text x="394" y="182" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+id: int</text>
+<text x="394" y="206" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+owner_id: int</text>
+<text x="394" y="230" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+title: str</text>
+<text x="394" y="254" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+price: float</text>
+<text x="394" y="278" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+status: str</text>
+<text x="394" y="314" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+update()</text>
+<text x="394" y="338" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+mark_sold()</text>
+<rect x="700" y="120" width="250" height="180" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M700,160 H950 M700,238 H950" stroke="#cfd9d4" fill="none"/>
+<rect x="700" y="120" width="250" height="40" rx="10" ry="10" fill="#f0a04b" stroke="#f0a04b" stroke-width="2"/>
+<text x="825.0" y="147" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Session</text>
+<text x="714" y="182" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+token: str</text>
+<text x="714" y="206" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+user_id: int</text>
+<text x="714" y="230" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+expires_at: str</text>
+<text x="714" y="262" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+is_valid()</text>
+<rect x="60" y="390" width="250" height="160" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M60,430 H310 M60,508 H310" stroke="#cfd9d4" fill="none"/>
+<rect x="60" y="390" width="250" height="40" rx="10" ry="10" fill="#7aa9a0" stroke="#7aa9a0" stroke-width="2"/>
+<text x="185.0" y="417" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Favorite</text>
+<text x="74" y="452" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+id: int</text>
+<text x="74" y="476" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+user_id: int</text>
+<text x="74" y="500" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+item_id: int</text>
+<text x="74" y="532" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+toggle()</text>
+<rect x="380" y="390" width="250" height="170" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M380,430 H630 M380,534 H630" stroke="#cfd9d4" fill="none"/>
+<rect x="380" y="390" width="250" height="40" rx="10" ry="10" fill="#d98b63" stroke="#d98b63" stroke-width="2"/>
+<text x="505.0" y="417" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Inquiry</text>
+<text x="394" y="452" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+id: int</text>
+<text x="394" y="476" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+item_id: int</text>
+<text x="394" y="500" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+buyer_id: int</text>
+<text x="394" y="524" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+reply: str</text>
+<text x="394" y="558" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+reply()</text>
+<rect x="700" y="390" width="250" height="170" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M700,430 H950 M700,534 H950" stroke="#cfd9d4" fill="none"/>
+<rect x="700" y="390" width="250" height="40" rx="10" ry="10" fill="#8b7bd8" stroke="#8b7bd8" stroke-width="2"/>
+<text x="825.0" y="417" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Order</text>
+<text x="714" y="452" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+id: int</text>
+<text x="714" y="476" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+item_id: int</text>
+<text x="714" y="500" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+buyer_id: int</text>
+<text x="714" y="524" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+status: str</text>
+<text x="714" y="558" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+confirm()</text>
+<text x="714" y="582" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+cancel()</text>
+<rect x="1040" y="120" width="300" height="190" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M1040,160 H1340 M1040,212 H1340" stroke="#cfd9d4" fill="none"/>
+<rect x="1040" y="120" width="300" height="40" rx="10" ry="10" fill="#16836b" stroke="#16836b" stroke-width="2"/>
+<text x="1190.0" y="147" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">APIHandler</text>
+<text x="1054" y="182" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">-db: Database</text>
+<text x="1054" y="206" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">-auth: AuthService</text>
+<text x="1054" y="236" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+do_GET/POST/PUT/DELETE()</text>
+<text x="1054" y="260" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+_handle_api()</text>
+<text x="1054" y="284" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+_send_json()</text>
+<rect x="1040" y="390" width="300" height="180" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M1040,430 H1340 M1040,456 H1340" stroke="#cfd9d4" fill="none"/>
+<rect x="1040" y="390" width="300" height="40" rx="10" ry="10" fill="#4ea8de" stroke="#4ea8de" stroke-width="2"/>
+<text x="1190.0" y="417" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Database</text>
+<text x="1054" y="452" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">+DB_PATH: Path</text>
+<text x="1054" y="480" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+connection()</text>
+<text x="1054" y="504" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+init_db()</text>
+<text x="1054" y="528" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+hash_password()</text>
+<rect x="380" y="650" width="570" height="150" rx="10" ry="10" fill="#ffffff" stroke="#cfd9d4" stroke-width="2"/>
+<path d="M380,690 H950 M380,742 H950" stroke="#cfd9d4" fill="none"/>
+<rect x="380" y="650" width="570" height="40" rx="10" ry="10" fill="#f0a04b" stroke="#f0a04b" stroke-width="2"/>
+<text x="665.0" y="677" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">AuthService / SearchService / TradeService</text>
+<text x="394" y="712" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">-conn: Connection</text>
+<text x="394" y="736" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#1f2d2a" text-anchor="start">-user: User</text>
+<text x="394" y="766" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#16836b" text-anchor="start">+login() / +search_items() / +create_order()</text>
+<line x1="310" y1="210" x2="380" y2="210" stroke="#16836b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="345.0" y="204.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle">1 : N 发布</text>
+<line x1="310" y1="460" x2="380" y2="440" stroke="#16836b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="345.0" y="444.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle">1 : N 收藏</text>
+<line x1="630" y1="460" x2="700" y2="450" stroke="#16836b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="665.0" y="449.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle">1 : N 咨询</text>
+<line x1="630" y1="520" x2="700" y2="520" stroke="#16836b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="665.0" y="514.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#16836b" text-anchor="middle">1 : N 意向</text>
+<line x1="950" y1="210" x2="1040" y2="210" stroke="#6c7b76" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<text x="995.0" y="204.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle">依赖</text>
+<line x1="1190" y1="310" x2="1190" y2="390" stroke="#6c7b76" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<text x="1190.0" y="344.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle">调用</text>
+<line x1="1040" y1="480" x2="950" y2="720" stroke="#6c7b76" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<text x="995.0" y="594.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12" font-weight="500" fill="#6c7b76" text-anchor="middle">数据访问</text>
+<text x="700" y="856" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#6c7b76" text-anchor="middle">实体关系：一个用户可发布多个物品、收藏多个物品；一个物品可收到多条咨询和交易意向。</text>
+</svg>

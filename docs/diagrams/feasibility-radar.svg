@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#6c7b76"/>
+  </marker>
+  <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#16836b"/>
+  </marker>
+</defs>
+<rect width="1200" height="760" fill="#f7f9f6"/>
+<text x="48" y="54" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#1f2d2a">可行性分析——五维雷达图</text>
+<line x1="48" y1="72" x2="1152" y2="72" stroke="#cfd9d4" stroke-width="1.5"/>
+<polygon points="370.0,363.0 409.9,392.0 394.7,439.0 345.3,439.0 330.1,392.0" fill="none" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="375" y="368.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="400" fill="#6c7b76" text-anchor="start">1</text>
+<polygon points="370.0,321.0 449.9,379.0 419.4,473.0 320.6,473.0 290.1,379.0" fill="none" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="375" y="326.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="400" fill="#6c7b76" text-anchor="start">2</text>
+<polygon points="370.0,279.0 489.8,366.1 444.1,506.9 295.9,506.9 250.2,366.1" fill="none" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="375" y="284.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="400" fill="#6c7b76" text-anchor="start">3</text>
+<polygon points="370.0,237.0 529.8,353.1 468.7,540.9 271.3,540.9 210.2,353.1" fill="none" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="375" y="242.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="400" fill="#6c7b76" text-anchor="start">4</text>
+<polygon points="370.0,195.0 569.7,340.1 493.4,574.9 246.6,574.9 170.3,340.1" fill="none" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="375" y="200.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="11" font-weight="400" fill="#6c7b76" text-anchor="start">5</text>
+<line x1="370" y1="405" x2="370.0" y2="195.0" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="370.0" y="158.0" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#1f2d2a" text-anchor="middle">经济可行性</text>
+<line x1="370" y1="405" x2="569.7218684219822" y2="340.10643118126103" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="609.6662421063787" y="332.1277174175133" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#1f2d2a" text-anchor="start">技术可行性</text>
+<line x1="370" y1="405" x2="493.4349029814193" y2="574.8935688187389" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="518.1218835777032" y="613.8722825824867" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#1f2d2a" text-anchor="start">操作可行性</text>
+<line x1="370" y1="405" x2="246.56509701858067" y2="574.8935688187389" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="221.87811642229678" y="613.8722825824867" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#1f2d2a" text-anchor="end">人员可行性</text>
+<line x1="370" y1="405" x2="170.27813157801774" y2="340.1064311812611" stroke="#cfd9d4" stroke-width="1.2"/>
+<text x="130.33375789362128" y="332.1277174175133" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#1f2d2a" text-anchor="end">时间可行性</text>
+<polygon points="370.0,211.8 545.8,347.9 486.0,564.7 266.3,547.7 190.3,346.6" fill="rgba(22,131,107,.22)" stroke="#16836b" stroke-width="3"/>
+<circle cx="370.0" cy="211.8" r="6" fill="#16836b" stroke="white" stroke-width="2"/>
+<text x="380.0" y="201.8" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#16836b" text-anchor="start">4.6</text>
+<circle cx="545.8" cy="347.9" r="6" fill="#16836b" stroke="white" stroke-width="2"/>
+<text x="555.7552442113443" y="337.89365943950975" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#16836b" text-anchor="start">4.4</text>
+<circle cx="486.0" cy="564.7" r="6" fill="#16836b" stroke="white" stroke-width="2"/>
+<text x="496.0288088025342" y="554.6999546896146" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#16836b" text-anchor="start">4.7</text>
+<circle cx="266.3" cy="547.7" r="6" fill="#16836b" stroke="white" stroke-width="2"/>
+<text x="276.3146814956078" y="537.7105978077407" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#16836b" text-anchor="start">4.2</text>
+<circle cx="190.3" cy="346.6" r="6" fill="#16836b" stroke="white" stroke-width="2"/>
+<text x="200.25031842021596" y="336.59578806313493" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#16836b" text-anchor="start">4.5</text>
+<rect x="760" y="120" width="370" height="470" rx="16" ry="16" fill="#ffffff" stroke="#cfd9d4" stroke-width="1.5"/>
+<text x="788" y="162" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="22" font-weight="700" fill="#1f2d2a" text-anchor="start">评估结论</text>
+<rect x="786" y="186" width="318" height="60" rx="8" ry="8" fill="#fafcfb" stroke="#e8eeea" stroke-width="1.5"/>
+<text x="800" y="210" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="700" fill="#16836b" text-anchor="start">经济  4.6</text>
+<text x="800" y="234" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#6c7b76" text-anchor="start">零许可费用，标准库开发，校内自提无物流成本。</text>
+<rect x="786" y="258" width="318" height="60" rx="8" ry="8" fill="#fafcfb" stroke="#e8eeea" stroke-width="1.5"/>
+<text x="800" y="282" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="700" fill="#16836b" text-anchor="start">技术  4.4</text>
+<text x="800" y="306" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#6c7b76" text-anchor="start">Python + SQLite + 原生前端，复杂度可控。</text>
+<rect x="786" y="330" width="318" height="60" rx="8" ry="8" fill="#fafcfb" stroke="#e8eeea" stroke-width="1.5"/>
+<text x="800" y="354" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="700" fill="#16836b" text-anchor="start">操作  4.7</text>
+<text x="800" y="378" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#6c7b76" text-anchor="start">界面贴近校园场景，三步完成发布与交易。</text>
+<rect x="786" y="402" width="318" height="60" rx="8" ry="8" fill="#fafcfb" stroke="#e8eeea" stroke-width="1.5"/>
+<text x="800" y="426" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="700" fill="#16836b" text-anchor="start">人员  4.2</text>
+<text x="800" y="450" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#6c7b76" text-anchor="start">单人/小团队可完成，AI 辅助编码与文档。</text>
+<rect x="786" y="474" width="318" height="60" rx="8" ry="8" fill="#fafcfb" stroke="#e8eeea" stroke-width="1.5"/>
+<text x="800" y="498" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" font-weight="700" fill="#16836b" text-anchor="start">时间  4.5</text>
+<text x="800" y="522" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" font-weight="400" fill="#6c7b76" text-anchor="start">Demo 范围清晰，2-3 周可交付完整材料。</text>
+<text x="48" y="726" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" fill="#6c7b76">评分口径：1=不可行，3=一般可行，5=完全可行；综合平均分 4.48，项目整体可行。</text>
+</svg>
